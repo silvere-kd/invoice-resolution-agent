@@ -1,5 +1,5 @@
 [project]
-name = "invoice-exception-agent"
+name = "invoice-resolution-agent"
 version = "0.1.0"
 description = "Accounts-payable investigator for held invoices, with approval-controlled case updates."
 requires-python = ">=3.11"

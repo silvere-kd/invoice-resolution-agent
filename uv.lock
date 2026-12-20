@@ -21,7 +21,7 @@ wheels = [
 ]
 
 [[package]]
-name = "invoice-exception-agent"
+name = "invoice-resolution-agent"
 version = "0.1.0"
 source = { virtual = "." }
 
