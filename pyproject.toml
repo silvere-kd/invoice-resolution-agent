@@ -1,0 +1,25 @@
+[project]
+name = "invoice-exception-agent"
+version = "0.1.0"
+description = "Accounts-payable investigator for held invoices, with approval-controlled case updates."
+requires-python = ">=3.11"
+dependencies = []
+
+# An application, not a library: nothing imports it from outside, so uv does not
+# build or install it. Modules sit flat in src/ and reach the tests through the
+# pythonpath below.
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]
+
+# A dependency group rather than an optional extra, so `uv run pytest` works in
+# a fresh clone with no flags. In rag-portfolio these lived in two places both
+# called "dev" and a clean checkout got one of them, so the tests would not run.
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
